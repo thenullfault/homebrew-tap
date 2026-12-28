@@ -20,7 +20,6 @@ cat > Formula/nullconvert.rb <<EOF
 class Nullconvert < Formula
   desc "Move playlists between Spotify, Deezer, YouTube Music, Tidal and more"
   homepage "$repo"
-  version "$version"
   license "MIT"
 
   on_macos do

@@ -1,7 +1,6 @@
 class Nullconvert < Formula
   desc "Move playlists between Spotify, Deezer, YouTube Music, Tidal and more"
   homepage "https://github.com/thenullfault/nullconvert"
-  version "0.6.0"
   license "MIT"
 
   on_macos do
