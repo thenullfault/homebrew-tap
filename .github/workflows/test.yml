@@ -1,0 +1,23 @@
+name: Test
+
+on:
+  push:
+  workflow_dispatch:
+  workflow_run:
+    workflows: [Update]
+    types: [completed]
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+          brew install thenullfault/tap/nullconvert
+          brew test thenullfault/tap/nullconvert
+          brew audit --formula thenullfault/tap/nullconvert
+          nullconvert --version
+          nullconvert update --check
