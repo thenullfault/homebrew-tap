@@ -4,11 +4,12 @@ set -eu
 repo=https://github.com/thenullfault/nullconvert
 version=$(curl -fsSLI -o /dev/null -w '%{url_effective}' "$repo/releases/latest")
 version=${version##*/v}
-echo "$version" | grep -Eq '^[0-9]+\.[0-9]+\.[0-9]+$'
+case "$version" in *[!0-9.]* | '') echo "unexpected version" >&2; exit 1 ;; esac
 sums=$(curl -fsSL "$repo/releases/download/v$version/SHA256SUMS")
 sum() {
   found=$(echo "$sums" | awk -v f="nullconvert-$1.tar.gz" '{ sub(/^\*/, "", $2) } $2 == f { print $1 }')
-  echo "$found" | grep -Eq '^[0-9a-f]{64}$' || { echo "no checksum for $1" >&2; exit 1; }
+  case "$found" in *[!0-9a-f]* | '') found= ;; esac
+  [ ${#found} -eq 64 ] || { echo "no single checksum for $1" >&2; exit 1; }
   echo "$found"
 }
 mac_arm=$(sum aarch64-apple-darwin)
