@@ -5,23 +5,23 @@ class Nullconvert < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/thenullfault/nullconvert/releases/download/v0.8.0/nullconvert-aarch64-apple-darwin.tar.gz"
-      sha256 "f9a3f437aca3541d05eebe3cc8dce4920d79a25067dce68fef4ed7d3ff602c78"
+      url "https://github.com/thenullfault/nullconvert/releases/download/v0.9.0/nullconvert-aarch64-apple-darwin.tar.gz"
+      sha256 "b23e42704cf1659019c0bff0ff79a30482beb3c5b54b71d56f06b4e7f2bc681a"
     end
     on_intel do
-      url "https://github.com/thenullfault/nullconvert/releases/download/v0.8.0/nullconvert-x86_64-apple-darwin.tar.gz"
-      sha256 "d2c69422028d65f7a569c3fd343ca363f546669f37e7133c95f466daac9d3a50"
+      url "https://github.com/thenullfault/nullconvert/releases/download/v0.9.0/nullconvert-x86_64-apple-darwin.tar.gz"
+      sha256 "06473d85a73bdb90e1c5b50c6c3a5f3f62609898eedb40c6dfebff1011456b5e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/thenullfault/nullconvert/releases/download/v0.8.0/nullconvert-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "e623759fcedf54e732a54d6adac0de2aa91e752f42189767101c5bcbf2b77fb6"
+      url "https://github.com/thenullfault/nullconvert/releases/download/v0.9.0/nullconvert-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "1f91997d1a2e8bef8bb5cb383f84f0f3fcc62b9e4213e91408fb32a7fa4c6562"
     end
     on_intel do
-      url "https://github.com/thenullfault/nullconvert/releases/download/v0.8.0/nullconvert-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "c87f7c810efe92031770d1c334dd2fd990e671ca5fc0624814cbbc8fafa9d42c"
+      url "https://github.com/thenullfault/nullconvert/releases/download/v0.9.0/nullconvert-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "85fcd5b47d635b496bd88d2d89162db0cc26f7fd88da8c1f01f6dc4096e192a7"
     end
   end
 
